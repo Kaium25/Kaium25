@@ -1,11 +1,23 @@
-# Machine learning for civil engineering
+# Md. Abdul Kaium Mia
 
-I use experimental data and machine learning to study the performance of concrete mixtures and structural connections. My research spans materials characterization, predictive modeling, and evaluation against engineering baselines.
+I study how concrete mixtures and structural connections perform. My work uses experimental data and machine learning to predict material properties and assess model predictions against engineering baselines. My research at Universiti Malaysia Sarawak (UNIMAS) includes the load capacity of bolted steel-to-timber connections in tropical hardwoods.
 
-| Research area | Question |
+[LinkedIn](https://bd.linkedin.com/in/md-abdul-kaium-mia-3a9ab0373) · [ResearchGate](https://www.researchgate.net/profile/Abdul-Kaium-Mia)
+
+## Selected publication
+
+**Predicting the capacity of single-row bolted steel–wood–steel connections in tropical hardwoods**  
+*Scientific Reports*, 16, 41073 (2026). The study combines design-equation predictions with residual learning and holds out complete connection groups during validation. [Article](https://doi.org/10.1038/s41598-026-77344-5) · [Archived analysis code](https://doi.org/10.5281/zenodo.21916212)
+
+## Reproducible examples
+
+Both examples generate their own synthetic data and run in Python with NumPy.
+
+| Project | What it demonstrates |
 | --- | --- |
-| Concrete strength | How do mixture proportions, constituent materials, and curing conditions relate to compressive and flexural strength? |
-| Thermal properties | How do phase-change materials affect the balance between thermal conductivity and compressive strength? |
-| Steel-to-timber connections | How well do statistical models estimate the load capacity of bolted connections, and how do their estimates compare with design equations? |
+| [Steel-to-timber connections](https://github.com/Kaium25/steel-timber-grouped-validation) | Grouped cross-validation that keeps repeated tests of the same connection configuration together, with a simulated capacity reference. |
+| [Concrete compressive strength](https://github.com/Kaium25/concrete-strength-nested-validation) | Nested cross-validation that selects model settings on inner folds and evaluates them on separate outer folds. |
 
-My workflows use Python and Jupyter for regression, cross-validation, hyperparameter tuning, and model interpretation. Current projects include swarm-optimized concrete strength models and group-aware validation for steel-to-timber connections.
+## Other research interests
+
+Concrete compressive and flexural strength, supplementary cementitious materials, and the relationship between strength and thermal conductivity in concrete containing phase-change materials.
