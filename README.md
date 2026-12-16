@@ -21,3 +21,8 @@ Both examples generate their own synthetic data and run in Python with NumPy.
 ## Other research interests
 
 Concrete compressive and flexural strength, supplementary cementitious materials, and the relationship between strength and thermal conductivity in concrete containing phase-change materials.
+
+
+## Zenodo research archives
+
+- **Fly-ash geopolymer concrete:** [Reproducibility code v1.0.0](https://doi.org/10.5281/zenodo.25097635) for study-separated evaluation of 28-day compressive strength. [Source dataset](https://doi.org/10.5281/zenodo.15313953) by Amine el Mahdi Safhi, Shima Pilehvar, and Mahdi Kioumarsi.
